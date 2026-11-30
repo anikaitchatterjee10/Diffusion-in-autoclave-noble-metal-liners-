@@ -40,30 +40,31 @@ Silver (Ag) barriers (liners, capsules, and coatings) are widely used in ammonot
 
 ### 2. Estimated Arrhenius Parameters & Plausibility Domain
 - **Activation Energy $Q$ Comparison Across Elements & Methods**: Compares Method 1 (ANN), Method 2 (linear regression), and Method 3 (MRA) across solutes sorted by atomic number.  
-  `![Activation Energy Comparison](figures/fig_q_comparison.png)`
+ 
 - **Pre-Exponential Factor $D_0$ Comparison Across Elements & Methods**: Compares MNR-derived $D_0$ values across estimation methods on a log scale.  
-  `![Pre-Exponential Factor Comparison](figures/fig_d0_comparison.png)`
+ 
 - **Mehrer's Plausibility Domain ($D$ at $600\,^\circ\text{C}$ vs. $Q$)**: Benchmarks estimated solute diffusivities and activation energies against FCC substitutional plausibility bounds and Ag self-diffusion.  
-  `![Mehrer Plausibility Domain](figures/fig_mehrer_domain.png)`
+  
 
 ### 3. Breakthrough Time vs. Temperature (with Uncertainty Bounds)
 - **95% Confidence Intervals ($1\text{ mm}$ vs. $200\,\mu\text{m}$, $50\text{–}850\,^\circ\text{C}$)**:
   - **Fe and Ni**: `![Breakthrough Time Fe and Ni](figures/fig_bt_ci_fe_ni.png)`
-  - **Cr and Mn (Appendix D)**: `![Breakthrough Time Cr and Mn](figures/fig_bt_ci_cr_mn.png)`
+  - **Cr and Mn (Appendix D)**: 
 
 ### 4. Temperature–Thickness Breakthrough Time Maps
 - **René® 41 Liner ($400\text{–}850\,^\circ\text{C}$, $0\text{–}1000\,\mu\text{m}$)**:
-  - **Fe and Ni**: `![Rene 41 Liner Fe and Ni](figures/fig_map_rene41_fe_ni.png)`
-  - **Cr and Mn (Appendix D)**: `![Rene 41 Liner Cr and Mn](figures/fig_map_rene41_cr_mn.png)`
+  - **Fe and Ni**: 
+  - **Cr and Mn (Appendix D)**: 
 - **René® 41 Tube / Head-Assembly Coating ($20\text{–}850\,^\circ\text{C}$, $0\text{–}500\,\mu\text{m}$)**:
-  - **Fe and Ni**: `![Rene 41 Coating Fe and Ni](figures/fig_map_coating_rene41_fe_ni.png)`
+  - **Fe and Ni**:
 - **Stainless Steel 1.4571 Head-Assembly Coating ($20\text{–}200\,^\circ\text{C}$, $0\text{–}500\,\mu\text{m}$)**:
-  - **Fe and Ni**: `![SS 1.4571 Coating Fe and Ni](figures/fig_map_ss14571_fe_ni.png)`
-  - **Cr and Mn (Appendix D)**: `![SS 1.4571 Coating Cr and Mn](figures/fig_map_ss14571_cr_mn.png)`
+  - **Fe and Ni**:
+  - **Cr and Mn (Appendix D)**: 
 
 ### 5. Literature GaN Impurity Benchmark
 - **Reported Impurity Concentrations in Ammonothermal GaN**: Compares literature concentrations for Cr, Mn, Fe, and Ni across mineralizers and barrier configurations.  
-  `![Literature GaN Impurity Concentrations](figures/fig_gan_impurities.png)`
+
+  
 
 ---
 
