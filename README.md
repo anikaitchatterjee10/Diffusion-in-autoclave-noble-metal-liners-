@@ -36,7 +36,7 @@ Silver (Ag) barriers (liners, capsules, and coatings) are widely used in ammonot
 
 ### 1. Meyer–Neldel Screening & Regression
 - **Z-Score Outlier Screening ($\ln D$ at $600\,^\circ\text{C}$ vs. $Q$) & MNR TLS Fit ($\ln D_0$ vs. $Q$)**: Identifies the 3 excluded outliers and shows the TLS regression line with $\pm 1\text{ SEE}$ band.  
-  `![Meyer-Neldel Analysis](figures/fig_mnr_tls.png)`
+
 
 ### 2. Estimated Arrhenius Parameters & Plausibility Domain
 - **Activation Energy $Q$ Comparison Across Elements & Methods**: Compares Method 1 (ANN), Method 2 (linear regression), and Method 3 (MRA) across solutes sorted by atomic number.  
@@ -48,7 +48,7 @@ Silver (Ag) barriers (liners, capsules, and coatings) are widely used in ammonot
 
 ### 3. Breakthrough Time vs. Temperature (with Uncertainty Bounds)
 - **95% Confidence Intervals ($1\text{ mm}$ vs. $200\,\mu\text{m}$, $50\text{–}850\,^\circ\text{C}$)**:
-  - **Fe and Ni**: `![Breakthrough Time Fe and Ni](figures/fig_bt_ci_fe_ni.png)`
+  - **Fe and Ni**: 
   - **Cr and Mn (Appendix D)**: 
 
 ### 4. Temperature–Thickness Breakthrough Time Maps
