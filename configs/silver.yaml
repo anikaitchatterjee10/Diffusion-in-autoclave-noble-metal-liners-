@@ -1,0 +1,23 @@
+diffusion_data:
+  raw_file: "data/raw/1-Literature_data.xlsx"
+  d0_column: "Pre- Exponential Factor D0m2s"
+  activation_energy_column: "Activation Energy QKJmol"
+  solute_column: "Solute"
+  reference_temperature_c: 600.0
+
+outlier_screening:
+  method: "joint_2d_z_score"
+  marginal_threshold: 2.0
+  outlier_threshold: 3.0
+  physical_outlier_threshold_q_kj_mol: 145.0
+
+onodera_model:
+  raw_file: "data/raw/2-Onodera_et_al_Q_calculation.xlsx"
+
+compiled_models:
+  raw_file: "data/raw/3-Activation_energies_compiled.xlsx"
+
+outputs:
+  processed_dir: "data/processed"
+  results_dir: "results"
+  figures_dir: "docs/figures"
